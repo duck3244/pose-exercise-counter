@@ -1,0 +1,21 @@
+model:
+  weights: models/yolov8n-pose.pt
+  conf_threshold: 0.5
+  iou_threshold: 0.5
+  imgsz: 640
+  device: auto
+
+camera:
+  source: 0
+  width: 1280
+  height: 720
+
+runtime:
+  target_fps: 30
+  keypoint_conf_min: 0.3
+
+smoothing:
+  enabled: true
+  min_cutoff: 1.0
+  beta: 0.007
+  d_cutoff: 1.0

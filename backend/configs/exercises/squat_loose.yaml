@@ -1,0 +1,20 @@
+name: squat_loose
+angle_key: knee
+up_threshold: 150.0
+down_threshold: 120.0
+hysteresis: 5.0
+min_rep_duration_s: 0.0
+
+scoring:
+  angle_target_min: 100.0
+  angle_target_max: 170.0
+  tempo_target_s: 2.0
+  tempo_tolerance_s: 1.0
+
+form_rules:
+  - id: shallow_rep
+    description: "더 깊게"
+    check: min_angle
+    operator: ">"
+    value: 110.0
+    severity: warn

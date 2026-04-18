@@ -1,0 +1,29 @@
+{
+  "exercise": "squat_loose",
+  "started_at": 1776408505.3528414,
+  "ended_at": 1776408510.3835394,
+  "calibration": null,
+  "meta": {
+    "source": "videos/squat_rishi.mp4"
+  },
+  "summary": {
+    "total_reps": 1,
+    "avg_score": 95.2,
+    "avg_duration_s": 2.58,
+    "violation_counts": {}
+  },
+  "reps": [
+    {
+      "rep_index": 1,
+      "duration_s": 2.576,
+      "min_angle": 41.35,
+      "max_angle": 161.94,
+      "score_total": 95.2,
+      "score_angle": 87.9,
+      "score_tempo": 100.0,
+      "score_rules": 100.0,
+      "violations": [],
+      "timestamp": 1776408508.0632408
+    }
+  ]
+}

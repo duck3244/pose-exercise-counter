@@ -1,0 +1,29 @@
+name: pushup
+angle_key: elbow
+up_threshold: 160.0
+down_threshold: 90.0
+hysteresis: 10.0
+min_rep_duration_s: 0.6
+
+scoring:
+  angle_target_min: 80.0
+  angle_target_max: 170.0
+  tempo_target_s: 2.0
+  tempo_tolerance_s: 0.8
+  weight_angle: 0.4
+  weight_tempo: 0.3
+  weight_rules: 0.3
+
+form_rules:
+  - id: shallow_rep
+    description: "팔꿈치를 더 굽히세요"
+    check: min_angle
+    operator: ">"
+    value: 100.0
+    severity: warn
+  - id: hip_sag
+    description: "엉덩이가 처졌습니다"
+    check: torso_tilt
+    operator: ">"
+    value: 20.0
+    severity: warn

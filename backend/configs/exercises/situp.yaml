@@ -1,0 +1,23 @@
+name: situp
+angle_key: hip
+up_threshold: 150.0
+down_threshold: 75.0
+hysteresis: 10.0
+min_rep_duration_s: 0.8
+
+scoring:
+  angle_target_min: 70.0
+  angle_target_max: 160.0
+  tempo_target_s: 2.5
+  tempo_tolerance_s: 1.0
+  weight_angle: 0.4
+  weight_tempo: 0.3
+  weight_rules: 0.3
+
+form_rules:
+  - id: shallow_situp
+    description: "상체를 더 일으키세요"
+    check: min_angle
+    operator: ">"
+    value: 90.0
+    severity: warn
